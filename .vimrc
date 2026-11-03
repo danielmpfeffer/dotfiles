@@ -10,6 +10,7 @@ syntax on
 set background=dark
 colorscheme slate
 set number
+set hlsearch
 
 " Tabs and indentation
 set expandtab
