@@ -11,7 +11,6 @@
 /* appearance — all stock defaults except font/colors */
 static const unsigned int borderpx  = 1;
 static const unsigned int snap      = 32;
-static const int swallowfloating    = 0; /* 1 means swallow floating windows by default */
 static const int showbar            = 1;
 static const int topbar             = 1;
 static const char *fonts[]          = { "DejaVu Sans Mono:size=12" };
@@ -31,9 +30,8 @@ static const char *colors[][3]      = {
 static const char *tags[] = { "1", "2", "3", "4", "5", "6", "7", "8", "9" };
 
 static const Rule rules[] = {
-	/* class         instance    title       tags mask     isfloating   isterminal   noswallow   monitor */
-	{ "Gimp",        NULL,       NULL,       0,            1,           0,           0,          -1 },
-	{ "Alacritty",   NULL,       NULL,       0,            0,           1,           0,          -1 },
+	/* class         instance    title       tags mask     isfloating   monitor */
+	{ "Gimp",        NULL,       NULL,       0,            1,           -1 },
 };
 
 /* layout(s) — stock defaults, stock order */
