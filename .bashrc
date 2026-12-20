@@ -105,4 +105,5 @@ unset _dot _live
 
 # opencode
 export PATH=/home/dan/.opencode/bin:$PATH
+[ -f "$HOME/.elan/env" ] && . "$HOME/.elan/env" # Lean
 . "$HOME/.cargo/env"
