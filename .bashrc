@@ -105,3 +105,4 @@ unset _dot _live
 
 # opencode
 export PATH=/home/dan/.opencode/bin:$PATH
+. "$HOME/.cargo/env"

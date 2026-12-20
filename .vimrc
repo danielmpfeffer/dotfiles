@@ -8,7 +8,7 @@ filetype plugin indent on
 " Visuals
 syntax on
 set background=dark
-colorscheme slate
+colorscheme nord 
 set number
 set hlsearch
 
