@@ -107,3 +107,12 @@ unset _dot _live
 export PATH=/home/dan/.opencode/bin:$PATH
 [ -f "$HOME/.elan/env" ] && . "$HOME/.elan/env" # Lean
 . "$HOME/.cargo/env"
+
+
+# BEGIN opam configuration
+# This is useful if you're using opam as it adds:
+#   - the correct directories to the PATH
+#   - auto-completion for the opam binary
+# This section can be safely removed at any time if needed.
+test -r '/home/dan/.opam/opam-init/init.sh' && . '/home/dan/.opam/opam-init/init.sh' > /dev/null 2> /dev/null || true
+# END opam configuration
